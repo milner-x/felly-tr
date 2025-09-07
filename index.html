@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-Milner | Advanced Software Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Orbitron:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Welcome Text Background -->
+    <div class="welcome-text-container">
+        <div class="welcome-text rgb-shine">WELCOME TO X MILNER</div>
+    </div>
+
+    <!-- Animated Background -->
+    <div id="particles-bg" class="particles-bg"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <span class="x">X</span>
+                </div>
+                <span class="logo-text">MILNER</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Services</a></li>
+                    <li><a href="#payment">Payments</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#team">Team</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="cta-button" id="getStartedBtn"><span>Get Started</span></button>
+                <button id="themeToggle">Light Mode</button>
+            </div>
+            
+            <!-- Mobile menu toggle -->
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transform Your Vision into Digital Reality</h1>
+                <p>X-Milner delivers cutting-edge software solutions for forward-thinking businesses. We blend innovation with expertise to build the future.</p>
+                <div class="hero-buttons">
+                    <button class="cta-button" id="exploreBtn"><span>Explore Solutions</span></button>
+                    <button class="outline-button" id="portfolioBtn">View Portfolio</button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <svg viewBox="0 0 800 600">
+                <path fill="none" stroke="#00c9ff" stroke-width="5" stroke-dasharray="10,10" d="M100,300 Q250,100 400,300 T700,300" />
+                <circle cx="100" cy="300" r="15" fill="#6a11cb" />
+                <circle cx="400" cy="300" r="15" fill="#2575fc" />
+                <circle cx="700" cy="300" r="15" fill="#00c9ff" />
+                <g transform="translate(200,200)">
+                    <rect x="-40" y="-40" width="80" height="80" rx="15" fill="none" stroke="#00c9ff" stroke-width="3" />
+                    <circle cx="0" cy="0" r="25" fill="none" stroke="#6a11cb" stroke-width="3" />
+                    <polygon points="-20,-20 20,-20 0,20" fill="none" stroke="#2575fc" stroke-width="3" />
+                </g>
+                <g transform="translate(600,400)">
+                    <rect x="-30" y="-30" width="60" height="60" rx="10" fill="none" stroke="#2575fc" stroke-width="3" />
+                    <line x1="-20" y1="0" x2="20" y2="0" stroke="#00c9ff" stroke-width="3" />
+                    <line x1="0" y1="-20" x2="0" y2="20" stroke="#00c9ff" stroke-width="3" />
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section class="payment-section" id="payment">
+        <div class="container">
+            <div class="section-title">
+                <h2>Secure Payment Solutions</h2>
+                <p>Fast, secure, and convenient payment processing for all your needs</p>
+            </div>
+            
+            <div class="payment-container">
+                <div class="payment-content">
+                    <h2>Easy & Secure Payments</h2>
+                    <p>We offer integrated payment solutions that make transactions seamless and secure. Whether you're paying for services or sending money to loved ones, our platform ensures your financial data is protected with bank-level security.</p>
+                    
+                    <div class="payment-features">
+                        <div class="payment-feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Bank-level security encryption</span>
+                        </div>
+                        <div class="payment-feature">
+                            <i class="fas fa-bolt"></i>
+                            <span>Instant transaction processing</span>
+                        </div>
+                        <div class="payment-feature">
+                            <i class="fas fa-globe"></i>
+                            <span>Global payment support</span>
+                        </div>
+                        <div class="payment-feature">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Mobile-friendly interface</span>
+                        </div>
+                    </div>
+                    
+                    <button class="cta-button" id="learnMorePayments"><span>Learn More</span></button>
+                </div>
+                
+                <div class="payment-form-container">
+                    <h3>Make a Payment</h3>
+                    
+                    <div class="payment-options">
+                        <div class="payment-option active" data-method="mpesa">
+                            <i class="fab fa-apple"></i>
+                            <span>M-Pesa</span>
+                        </div>
+                        <div class="payment-option" data-method="card">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Card</span>
+                        </div>
+                        <div class="payment-option" data-method="paypal">
+                            <i class="fab fa-paypal"></i>
+                            <span>PayPal</span>
+                        </div>
+                    </div>
+                    
+                    <form id="paymentForm">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="+254 7XX XXX XXX" required>
+                            <div class="error-message">Please enter a valid phone number</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="amount">Amount (KES)</label>
+                            <input type="range" id="amount" min="100" max="100000" step="100" value="1000" class="amount-slider">
+                            <div class="amount-display">KES 1,000</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="reason">Payment Reason</label>
+                            <select id="reason" required>
+                                <option value="">Select a reason</option>
+                                <option value="service">Service Payment</option>
+                                <option value="donation">Donation</option>
+                                <option value="invoice">Invoice Payment</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="error-message">Please select a payment reason</div>
+                        </div>
+                        
+                        <button type="submit" class="cta-button" style="width: 100%"><span>Proceed to Payment</span></button>
+                    </form>
+                    
+                    <div class="security-badge">
+                        <i class="fas fa-lock"></i>
+                        <span>All transactions are secure and encrypted</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Expertise</h2>
+                <p>We provide end-to-end software solutions tailored to your business needs</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Custom Development</h3>
+                    <p>Tailor-made software solutions designed to address your specific business challenges and objectives.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Applications</h3>
+                    <p>iOS and Android apps built with cutting-edge technologies for superior performance and user experience.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Solutions</h3>
+                    <p>Scalable cloud infrastructure and services to power your business growth and digital transformation.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Intelligent systems that learn, adapt, and deliver actionable insights for data-driven decisions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cyber Security</h3>
+                    <p>Comprehensive security solutions to protect your data, applications, and infrastructure.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Data Analytics</h3>
+                    <p>Transform raw data into valuable insights that drive innovation and business growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Development Process</h2>
+                <p>A systematic approach to delivering exceptional software solutions</p>
+            </div>
+            <div class="process-container">
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <i class="fas fa-lightbulb fa-3x" style="color: #00c9ff;"></i>
+                        <h3>Discovery & Planning</h3>
+                        <p>We analyze your requirements and create a detailed project roadmap.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <i class="fas fa-pencil-ruler fa-3x" style="color: #6a11cb;"></i>
+                        <h3>Design & Prototyping</h3>
+                        <p>Creating intuitive interfaces and user experiences with interactive prototypes.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <i class="fas fa-code fa-3x" style="color: #2575fc;"></i>
+                        <h3>Development</h3>
+                        <p>Agile development with regular iterations and continuous integration.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <i class="fas fa-rocket fa-3x" style="color: #ff00cc;"></i>
+                        <h3>Deployment & Support</h3>
+                        <p>Seamless deployment followed by ongoing maintenance and support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Tech Stack Section -->
+    <section class="tech-stack" id="tech">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Technology Stack</h2>
+                <p>Cutting-edge technologies powering innovative solutions</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <i class="fab fa-react tech-icon"></i>
+                    <h3>React</h3>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-vuejs tech-icon"></i>
+                    <h3>Vue.js</h3>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-node-js tech-icon"></i>
+                    <h3>Node.js</h3>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-python tech-icon"></i>
+                    <h3>Python</h3>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-database tech-icon"></i>
+                    <h3>MongoDB</h3>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-aws tech-icon"></i>
+                    <h3>AWS</h3>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-cloud tech-icon"></i>
+                    <h3>Azure</h3>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-robot tech-icon"></i>
+                    <h3>AI/ML</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-box">
+                    <div class="stat-number" id="projectsCount" data-target="250">0</div>
+                    <div class="stat-label">Projects Delivered</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" id="clientsCount" data-target="120">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" id="teamCount" data-target="30">0</div>
+                    <div class="stat-label">Expert Team Members</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" id="countriesCount" data-target="15">0</div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Clients Section -->
+    <section class="clients" id="clients">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trusted By Industry Leaders</h2>
+                <p>We've partnered with innovative companies across various industries</p>
+            </div>
+            <div class="clients-grid">
+                <div class="client-logo">TECHNOVA</div>
+                <div class="client-logo">GLOBAL INNOVATIONS</div>
+                <div class="client-logo">FINANCE PRO</div>
+                <div class="client-logo">HEALTHCARE PLUS</div>
+                <div class="client-logo">DATA INSIGHTS</div>
+                <div class="client-logo">CLOUD SOLUTIONS</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our services</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What industries do you specialize in? <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        We serve a diverse range of industries including fintech, healthcare, e-commerce, education, and logistics. Our team has expertise in creating tailored solutions for each sector's unique challenges.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How do you ensure the security of our data? <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        We implement industry-standard security protocols including end-to-end encryption, regular security audits, and compliance with GDPR and other regulations. All our developers undergo security training.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What is your typical project timeline? <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Project timelines vary based on complexity, but our agile approach ensures regular deliverables. A typical MVP development takes 3-6 months, with subsequent phases based on requirements.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you provide ongoing support after launch? <i class="fas极速加速器 fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, we offer comprehensive maintenance packages that include updates, bug fixes, performance monitoring, and feature enhancements to ensure your solution continues to perform optimally.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Timeline Section -->
+    <section class="timeline"极速加速器 id="timeline">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Journey</极速加速器h2>
+                <p>Milestones in our growth and innovation</p>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2018</div>
+                        <h3 class="timeline-title">Company Founded</h3>
+                        <p>X-Milner was established with a vision to transform businesses through innovative software solutions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class极速加速器="timeline-year">2019</div>
+                        <h3 class="timeline-title">First Major Client</h3>
+                        <p>Secured our first enterprise client, developing a fintech platform that processed over $1B in transactions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <h3 class="timeline-title">AI Division Launch</h3>
+                        <p>Expanded our capabilities with a dedicated AI and machine learning team to build intelligent solutions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2021</div>
+                        <h3 class="timeline-title">International Expansion</h3>
+                        <p>Opened offices in Europe and Asia, serving clients in over 15 countries worldwide.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <h3 class="timeline-title">Innovation Award</h3>
+                        <p>Received the Global Tech Innovation Award for our healthcare AI platform that improved patient outcomes.</p>
+                    </极速加速器div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2极速加速器>Stay Updated with Our Innovations</h2>
+                <p>Subscribe to our newsletter for the latest tech insights, case studies, and company news.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Portfolio</h2>
+                <p>Explore our latest projects and success stories</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3极速加速器wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVuf极速加速器DB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Fintech Dashboard" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Fintech Dashboard</h3>
+                        <p>Advanced financial analytics platform with real-time data visualization</p>
+                        <button class="outline-button view-details" data-project="fintech">View Details</button>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8极速加速器fHx8fA%3极速加速器D%3D&auto=format&fit=crop&w=1470&q=80" alt="E-commerce Platform" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>E-commerce Platform</h3>
+                        <p>Scalable online shopping solution with AI-powered recommendations</极速加速器p>
+                        <button class="outline-button view-details" data-project="ecommerce">View Details</button>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Healthcare System" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Healthcare System</h3>
+                        <p>Patient management platform with telehealth capabilities</p>
+                        <button class="outline-button view-details" data-project="healthcare">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Client Testimonials</h2>
+                <p>What our clients say about working with us</p>
+            </div>
+            <div class="testimonial-container">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="client-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="client-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>CTO, TechNova Solutions</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        "X-Milner transformed our legacy systems into a modern, cloud-based infrastructure. Their team's expertise and dedication exceeded our expectations. The project was delivered on time and under budget."
+                    </div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <极速加速器i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="client-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="client-info">
+                            <h4>Michael Chen</h4>
+                            <p>CEO, Global Innovations</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        "Working with X-Milner has been a game-changer for our business. Their custom AI solution increased our operational efficiency by 40% and provided insights we never thought possible."
+                    </div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="client-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="client-info">
+                            <h4>Emma Rodriguez</h4>
+                            <p>Director, FinTech Global</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        "The security solution implemented by X-Milner not only protected our systems but also improved our compliance posture. Their team is knowledgeable, responsive, and truly cares about our success."
+                    </div>
+                    <div class="rating">
+                        <i class="fas fa-star"></极速加速器i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Team</h2>
+                <p>Meet the experts behind X-Milner</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Alex Morgan" class="member-img">
+                    <div class="member-info">
+                        <h3>Alex Morgan</h3>
+                        <p>Founder & CEO</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin-in"></i><span class="tooltip">LinkedIn</span></a>
+                            <a href="#"><i class="fab fa-twitter"></i><span class="tooltip">Twitter</span></a>
+                            <a href="#"><i class="fab fa-github"></i><span class="tooltip">GitHub</span></a>
+                        </div>
+                    </极速加速器div>
+                </div>
+                <div class="team-member">
+                    <img src="极速加速器"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1376极速加速器&q=80" alt="Sarah Johnson" class="member-img">
+                    <div class="member-info">
+                        <h3>Sarah Johnson</h3>
+                        <p>CTO</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin-in"></i><span class="tooltip">LinkedIn</span></a>
+                            <a href="#"><i class="fab fa-twitter"></i><span class="tooltip">Twitter</span></a>
+                            <a href="#"><i class="fab fa-github"></i><span class="tooltip">GitHub</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3极速加速器fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Michael Chen" class="member-img">
+                    <div class="member-info">
+                        <h3>Michael Chen</h3>
+                        <p>Lead Developer</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin-in"></i><span class="tooltip">LinkedIn</span></a>
+                            <a href="#"><i class="fab fa-twitter"></i><span class="tooltip">Twitter</span></极速加速器a>
+                            <a href="#"><i class="fab fa-github"></i><span class="tooltip">GitHub</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1361&q=80" alt="Emma Rodriguez" class="member-img">
+                    <div class="member-info">
+                        <h3>Emma Rodriguez</h3>
+                        <p>UI/UX Designer</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin-in"></i><span class="tooltip">LinkedIn</span></a>
+                            <a href="#"><i class="fab fa-dribbble"></i><span class="tooltip">Dribbble</span></a>
+                            <a href="#"><i class="fab fa-behance"></i><span class="tooltip">Behance</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <p>Have a project in mind? Let's discuss how we can help you achieve your goals</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div>
+                        <h3>Contact Information</h3>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Our Headquarters</h4>
+                                <p>123 Innovation Drive, Tech Park, San Francisco, CA 94103</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact极速加速器-details">
+                                <h4>Phone Number</h4>
+                                <p>+1 (415) 555-0123</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email Address</h4>
+                                <p><a href="mailto:info@x-milner.com">info@x-milner.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-twitter"></i><span class="tooltip">Twitter</span></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i><span class="tooltip">LinkedIn</span></a>
+                            <a href="#"><i class="fab fa-github"></i><span class="tooltip">GitHub</span></a>
+                            <a href="#"><i class="fab fa-dribbble"></i><span class="tooltip">Dribbble</span></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send us a message</h3>
+                    <form id="contactForm">
+                        <div class极速加速器="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Enter your name" required>
+                            <div class="error-message">Please enter your name</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                            <div class="error-message">Please enter a valid email address</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="What is this regarding?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" placeholder="Tell us about your project" required></textarea>
+                            <div class="error-message">Please enter your message</div>
+                        </极速加速器div>
+                        <button type="submit" class="cta-button"><span>Send Message</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <span class="x">X</span>
+                        </div>
+                        <span class="logo-text">MILNER</span>
+                    </a>
+                    <p>Transforming businesses through innovative software solutions since 2023. We build the technology that powers your vision.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-github"></极速加速器i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#features"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#payment"><i class="fas fa-chevron-right"></i> Payments</a></li>
+                        <li><a href="#portfolio"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+                        <li><a href="#team"><i class="fas fa-chevron-right"></i> Team</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Custom Software</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></极速加速器i> Mobile Apps</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Cloud Solutions</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> UI/UX Design</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                        <极速加速器li><a href="#"><i class="fas fa-chevron-right"></i> Case Studies</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Documentation</a></li>
+                        <li><a href="#"><极速加速器i class="fas fa-chevron-right"></i> Support</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 X-Milner Technologies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top button -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Chat bubble -->
+    <div class="chat-bubble">
+        <i class="fas fa-comments"></i>
+    </div>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle">Project Title</h2>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Project Image">
+                </极速加速器div>
+                <div class="modal-details">
+                    <h3 id="modalSubtitle">Project Subtitle</h3>
+                    <p id="modalDescription">Project description goes here...</p>
+                    <div class="modal-tech">
+                        <span class="tech极速加速器-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">AWS</span>
+                    </div>
+                    <button class="cta-button">Visit Project</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Processing Modal -->
+    <div class="modal" id="paymentProcessingModal">
+        <div class="modal-content">
+            <div class="payment-processing">
+                <i class="fas fa-circle-notch"></i>
+                <h3>Processing Payment</h3>
+                <p>Please wait while we process your payment...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Success Modal -->
+    <div class="modal" id="paymentSuccessModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closePaymentSuccessModal">&times;</span>
+            <div class="payment-success">
+                <i class="fas fa-check-circle"></i>
+                <h3>Payment Successful!</h3>
+                <p>Thank you for your payment. Your transaction has been completed successfully.</p>
+                <p>A receipt has been sent to your phone number.</p>
+                <button class="cta-button" id="successCloseBtn">Continue</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chat Modal -->
+    <div class="chat-modal" id="chatModal">
+        <div class="chat-header">
+            <h3>X-Milner Support</h3>
+            <span class="close-chat">&times;</span>
+        </div>
+        <div class="chat-messages">
+            <div class="message bot">
+                <p>Hello! How can we assist you today?</p>
+            </div>
+        </div>
+        <div class="chat-input">
+            <input type="text" placeholder="Type your message...">
+            <button><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
